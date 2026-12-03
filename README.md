@@ -32,7 +32,7 @@ In the visual review, all three Restormers preserved cardiac anatomy more clearl
 | Restormer 1 | Restormer 2 |
 | --- | --- |
 | ![Restormer 1 reconstruction and absolute error](model1_visual_example.png) | ![Restormer 2 reconstruction and absolute error](model2_visual_example.png) |
-| **Restormer 3** | **U-Net baseline** |
+| **Restormer 3** | **U-Net** |
 | ![Restormer 3 reconstruction and absolute error](model3_visual_example.png) | ![U-Net reconstruction and absolute error](UNet_visual_example.png) |
 
 *Figure 2. Four reconstructions of the same cardiac frame. Within each panel, the top row shows the 4D Flow input and prediction. The bottom row shows the matched Cine reference and the absolute error. Brighter colors indicate larger differences from Cine.*
