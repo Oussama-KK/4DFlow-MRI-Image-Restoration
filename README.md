@@ -12,7 +12,7 @@ Leiden University Medical Center (LUMC) provided paired 4D Flow magnitude and Ci
 
 All four models use an encoder to extract features at progressively coarser scales and a decoder to reconstruct the image. Skip connections carry fine detail from the encoder to the decoder. The three Restormers share the architecture below and vary in feature width and the number of transformer blocks at each level. U-Net uses convolutional blocks and predicts the output intensities directly. Restormer learns a correction that it adds to the input.
 
-![Restormer encoder–decoder with four scales, skip connections and a channel-wise attention block](figures/Restormer_pipeline.png)
+![Restormer encoder–decoder with four scales, skip connections and a channel-wise attention block](Restormer_pipeline.png)
 
 *Figure 1. Restormer architecture from Zamir et al. (2022). The lower-right inset shows the channel attention matrix. The original diagram illustrates an RGB image. Our implementation uses one MRI magnitude channel.*
 
@@ -31,9 +31,9 @@ In the visual review, all three Restormers preserved cardiac anatomy more clearl
 
 | Restormer 1 | Restormer 2 |
 | --- | --- |
-| ![Restormer 1 reconstruction and absolute error](figures/model1_visual_example.png) | ![Restormer 2 reconstruction and absolute error](figures/model2_visual_example.png) |
+| ![Restormer 1 reconstruction and absolute error](model1_visual_example.png) | ![Restormer 2 reconstruction and absolute error](model2_visual_example.png) |
 | **Restormer 3** | **U-Net baseline** |
-| ![Restormer 3 reconstruction and absolute error](figures/model3_visual_example.png) | ![U-Net reconstruction and absolute error](figures/UNet_visual_example.png) |
+| ![Restormer 3 reconstruction and absolute error](model3_visual_example.png) | ![U-Net reconstruction and absolute error](UNet_visual_example.png) |
 
 *Figure 2. Four reconstructions of the same cardiac frame. Within each panel, the top row shows the 4D Flow input and prediction. The bottom row shows the matched Cine reference and the absolute error. Brighter colors indicate larger differences from Cine.*
 
